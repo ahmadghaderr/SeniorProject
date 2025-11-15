@@ -1,4 +1,4 @@
-const stripe = require('stripe')('sk_test_51RM3RoIoOh77DU0GhHkczSHkKdN74lrI0TZJOcTb1nfcApIXzMo0j0hX3LFxnS2VD7wz5MygkOz2PzI6QXachpqW00EB1DP7u5');
+const stripe = require("stripe")(process.env.STRIPE_SECRET_KEY);
 
 stripe.products.create({
   name: 'Starter Subscription',
