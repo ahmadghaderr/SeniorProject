@@ -1,0 +1,183 @@
+.Navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: black;
+  padding: 10px 20px;
+  z-index: 1000;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  flex-shrink: 0;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.logo-blue {
+  color: #007BFF;
+}
+
+.nav-center {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  z-index: 1101;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  height: 100vh;
+  width: 250px;
+  background-color: #111;
+  display: flex;
+  flex-direction: column;
+  padding-top: 60px;
+  transition: left 0.3s ease-in-out;
+  z-index: 1100;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  font-size: 18px;
+  border-bottom: 1px solid #333;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover {
+  background-color: #222;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.4);
+  z-index: 1099;
+  display: none;
+}
+
+.overlay.show {
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.login-button {
+  flex-shrink: 0;
+}
+
+.login-button a {
+  background-color: #007BFF;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.login-btn {
+  background-color: #007BFF;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.logout-btn {
+  background-color: #dc3545;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.logout-btn:hover {
+  background-color: #b02a37;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+  .nav-links {
+    display: none;
+  }
+
+  .nav-center {
+    display: none;
+  }
+
+  .Navbar {
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 576px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  .login-button a,
+  .logout-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  .hamburger {
+    font-size: 24px;
+  }
+}
+
+body {
+  padding-top: 70px;
+  background-color: #000;
+  color: #fff;
+}

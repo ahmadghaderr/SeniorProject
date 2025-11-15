@@ -1,0 +1,73 @@
+
+.r-buttons {
+  position: absolute;
+  top: 50%;
+  width: calc(100% + 40px); 
+  left: -20px;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  z-index: 10;
+  pointer-events: none; 
+}
+
+.r-prevButton,
+.r-nextButton {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 126, 32, 0.9); 
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  pointer-events: auto;
+  position: relative;
+}
+
+.r-prevButton:hover,
+.r-nextButton:hover {
+  background: #ff7e20; 
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(255, 126, 32, 0.4);
+}
+
+.r-prevButton::after,
+.r-nextButton::after {
+  content: '';
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-right: 3px solid white;
+  border-top: 3px solid white;
+}
+
+.r-prevButton::after {
+  transform: rotate(-135deg) translate(-2px, 2px);
+  margin-right: 3px;
+}
+
+.r-nextButton::after {
+  transform: rotate(45deg) translate(2px, 2px);
+  margin-left: 3px;
+}
+
+@media (max-width: 768px) {
+  .r-buttons {
+    width: 100%;
+    left: 0;
+    padding: 0 15px;
+    box-sizing: border-box;
+  }
+  
+  .r-prevButton,
+  .r-nextButton {
+    width: 40px;
+    height: 40px;
+  }
+}

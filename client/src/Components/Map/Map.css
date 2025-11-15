@@ -1,0 +1,185 @@
+/* Map Page Styles with Navbar Adjustment */
+:root {
+  --navbar-height: 80px; /* Adjust this to match your actual navbar height */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  padding-top: var(--navbar-height); /* Prevent navbar from covering content */
+  background-color: #f4f4f4;
+
+}
+
+/* Main Map Container */
+.map-container {
+  width: 100%;
+  min-height: calc(100vh - var(--navbar-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+/* Page Title */
+.map-title {
+  text-align: center;
+  margin: 0 0 25px 0;
+  font-size: 2.2rem;
+  color: #333;
+  font-weight: 600;
+  padding: 10px 0;
+  width: 100%;
+}
+
+/* Filter Controls */
+.map-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.map-controls label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.map-controls select {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  min-width: 200px;
+  transition: all 0.3s ease;
+}
+
+.map-controls select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* Map Wrapper */
+.map-wrapper {
+  height: 600px;
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+/* Leaflet Map Styling */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Popup Styling */
+.leaflet-popup-content {
+  font-family: 'Arial', sans-serif;
+  font-size: 1rem;
+  color: #333;
+  min-width: 200px;
+}
+
+.leaflet-popup-content img {
+  border-radius: 8px;
+  max-width: 100%;
+  margin: 10px 0;
+  display: block;
+}
+
+.leaflet-popup-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  color: #007bff;
+}
+
+/* Marker Styling */
+.leaflet-marker-icon {
+  transition: transform 0.3s ease;
+}
+
+.leaflet-marker-icon:hover {
+  transform: scale(1.2);
+}
+
+/* Status Messages */
+.loading, .error {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.loading {
+  color: #007bff;
+  background-color: rgba(0, 123, 255, 0.1);
+}
+
+.error {
+  color: #e74c3c;
+  background-color: rgba(231, 76, 60, 0.1);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .map-wrapper {
+    height: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --navbar-height: 70px; /* Adjust for mobile navbar if different */
+  }
+
+  .map-title {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  .map-wrapper {
+    height: 450px;
+    border-radius: 8px;
+  }
+
+  .map-controls {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .map-controls select {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-container {
+    padding: 20px 15px;
+  }
+
+  .map-title {
+    font-size: 1.5rem;
+  }
+
+  .map-wrapper {
+    height: 350px;
+    border-radius: 6px;
+  }
+}

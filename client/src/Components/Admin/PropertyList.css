@@ -1,0 +1,169 @@
+.property-container {
+  padding: 20px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #121212;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  min-height: 100vh;
+  overflow-x: auto;
+}
+
+.property-titlee {
+  color: #fff;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.property-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  min-width: 1200px;
+}
+
+.property-header {
+  padding: 12px 15px;
+  text-align: left;
+  background-color: #333;
+  color: #fff;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  border-bottom: 2px solid #444;
+}
+
+.property-cell {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #2a2a2a;
+  color: #dcdcdc;
+  font-size: 14px;
+  background-color: #1e1e1e;
+}
+
+.property-cell:first-child {
+  color: #bbb;
+  font-family: 'Courier New', monospace;
+}
+
+.property-table tr:nth-child(even) .property-cell {
+  background-color: #222;
+}
+
+.property-table tr:hover .property-cell {
+  background-color: #2d2d2d;
+}
+
+.property-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.property-btn {
+  padding: 8px 12px;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.property-btn-accept {
+  background-color: #28a745;
+}
+
+.property-btn-reject {
+  background-color: #dc3545;
+}
+
+.property-btn-edit {
+  background-color: #17a2b8;
+}
+
+.property-btn-delete {
+  background-color: #e63946;
+}
+
+.property-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.property-no-data {
+  text-align: center;
+  padding: 20px;
+  color: #bbb;
+  background-color: #222;
+}
+
+.property-status-pending {
+  color: #ffc107;
+}
+
+.property-status-accepted {
+  color: #28a745;
+}
+
+.property-status-rejected {
+  color: #dc3545;
+}
+.property-input-rejection {
+  margin-bottom: 5px;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+
+.property-status-available {
+  color: #4caf50;
+}
+
+.property-status-sold {
+  color: #f44336;
+}
+
+@media (max-width: 1200px) {
+  .property-container {
+    padding: 15px;
+  }
+  
+  .property-header,
+  .property-cell {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .property-container {
+    padding: 10px;
+    border-radius: 0;
+  }
+  
+  .property-table {
+    min-width: 1200px;
+  }
+  
+  .property-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+  
+  .property-actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+}

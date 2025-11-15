@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+body.login-page {
+  font-family: 'Poppins', sans-serif;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("C:/Users/jadgh/Downloads/Rectangle 2210 (1).png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-box {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 12px 15px;
+  position: relative;
+}
+
+.input-icon {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-right: 10px;
+}
+
+.eye-icon {
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+}
+
+.input-field input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+}
+
+.input-field input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.error-message {
+  color: #ff6b6b;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #4361ee;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #3a56d4;
+}
+
+.forgot-password {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.toggle-text {
+  text-align: center;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 20px;
+}
+
+.toggle-text span {
+  color: #4361ee;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-filter-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.search-filter-header {
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.search-filter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.filter-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 12px 15px;
+}
+
+.filter-item label {
+  color: white;
+  font-size: 16px;
+}
+
+.filter-item select,
+.filter-item input {
+  background: transparent;
+  color: white;
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+}
+
+.filter-item select:focus,
+.filter-item input:focus {
+  border: 1px solid #4361ee;
+}
+
+.filter-item input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.search-btn {
+  width: 100%;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #e65c5c;
+}
+
+.search-filter-footer {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.search-filter-footer .reset-btn,
+.search-filter-footer .submit-btn {
+  background-color: #4361ee;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-filter-footer .reset-btn:hover,
+.search-filter-footer .submit-btn:hover {
+  background-color: #3a56d4;
+}
+
+@media (max-width: 480px) {
+  .search-filter-container {
+    padding: 15px;
+  }
+
+  .search-filter-header {
+    font-size: 20px;
+  }
+
+  .filter-item {
+    flex-direction: column;
+  }
+
+  .search-btn {
+    font-size: 14px;
+  }
+
+  .auth-box {
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}

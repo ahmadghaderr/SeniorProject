@@ -1,0 +1,114 @@
+.edit-property-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.edit-property-heading {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.edit-property-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.image-preview {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.image-thumbnail-container {
+  position: relative;
+}
+
+.image-thumbnail {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.remove-image-btn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.remove-image-btn:hover {
+  background: darkred;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-input,
+.form-select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.form-checkbox {
+  width: 20px;
+  height: 20px;
+}
+
+.submit-btn {
+  padding: 14px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background-color: #45a049;
+}
+
+.rejection-reason-section {
+  margin-top: 20px;
+}
+
+.rejection-reason-section textarea {
+  resize: vertical;
+  height: 120px;
+}
+
+@media (max-width: 600px) {
+  .form-section {
+    gap: 6px;
+  }
+  
+  .edit-property-container {
+    padding: 20px;
+  }
+
+  .submit-btn {
+    padding: 12px;
+  }
+}
